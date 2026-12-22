@@ -8,7 +8,7 @@ M2 VDD b N001 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
 M5 VDD N001 CARRY VDD gf180_pmos_3p3 l=0.28u w=1u m=1
 M4 N002 b 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
 M6 CARRY N001 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
-V3 b 0 PULSE(0 3.3 0 1n 1n 20n 40n)
+V3 b 0 PULSE(0 3.3 5n 1n 1n 20n 40n)
 M8 N008 a 0 N010 gf180_nmos_3p3 l=0.28u w=1u m=1
 M10 N009 b 0 N018 gf180_nmos_3p3 l=0.28u w=1u m=1
 M9 VDD b N009 N015 gf180_pmos_3p3 l=0.28u w=1u m=1
