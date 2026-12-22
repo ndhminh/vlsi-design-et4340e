@@ -1,0 +1,33 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\Downloads\VLSI Design (ET4340E)\Midterm Project\XOR Gate\XOR_Gate.net
+Start Time: Tue Dec 22 13:39:52 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n008 is floating.
+WARNING: Node n016 is floating.
+WARNING: Node n013 is floating.
+WARNING: Node n014 is floating.
+WARNING: Node n009 is floating.
+WARNING: Node n010 is floating.
+WARNING: Node n015 is floating.
+WARNING: Node nc_01 is floating.
+WARNING: Node n004 is floating.
+WARNING: Node n005 is floating.
+WARNING: Node n001 is floating.
+WARNING: Node n002 is floating.
+
+Early termination of direct N-R iteration.
+Direct Newton iteration failed to find operating point.
+Starting Gmin stepping
+Gmin stepping succeeded in finding the operating point.
+
+Total elapsed time: 0.227 seconds.
+
+Files loaded:
+D:\Downloads\VLSI Design (ET4340E)\Midterm Project\XOR Gate\XOR_Gate.net
+C:\Users\minhn\AppData\Local\LTspice\lib\cmp\standard.mos
+D:\Downloads\VLSI Design (ET4340E)\Gf180mcu_for_LTSpice\gf180_ptm_style.lib
+
