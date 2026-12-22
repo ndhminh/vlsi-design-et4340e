@@ -1,6 +1,6 @@
 LTspice 26.0.1 for Windows
 Circuit: D:\Downloads\VLSI Design (ET4340E)\Midterm Project\XOR Gate\XOR_Gate.net
-Start Time: Tue Dec 22 13:39:52 2026
+Start Time: Tue Dec 22 14:28:55 2026
 solver = Normal
 Maximum thread count: 8
 tnom = 27
@@ -24,7 +24,7 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.227 seconds.
+Total elapsed time: 0.209 seconds.
 
 Files loaded:
 D:\Downloads\VLSI Design (ET4340E)\Midterm Project\XOR Gate\XOR_Gate.net
