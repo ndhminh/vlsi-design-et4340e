@@ -1,16 +1,22 @@
 LTspice 26.0.1 for Windows
 Circuit: D:\Downloads\VLSI Design (ET4340E)\Midterm Project\AND Gate\AND_Gate.net
-Start Time: Tue Dec 22 18:25:17 2026
+Start Time: Thu Dec 24 01:37:51 2026
 solver = Normal
 Maximum thread count: 12
 tnom = 27
 temp = 27
 method = trap
 Direct Newton iteration succeeded in finding operating point.
-Total elapsed time: 0.775 seconds.
+Total elapsed time: 0.617 seconds.
 
 Files loaded:
 D:\Downloads\VLSI Design (ET4340E)\Midterm Project\AND Gate\AND_Gate.net
 C:\Users\minhn\AppData\Local\LTspice\lib\cmp\standard.mos
 D:\Downloads\VLSI Design (ET4340E)\Gf180mcu_for_LTSpice\gf180_ptm_style.lib
 
+tplh_a=8.69743097552e-11 FROM 2.00500000018e-08 TO 2.01369743116e-08
+tphl_a=8.59522379105e-11 FROM 1.01500000009e-08 TO 1.02359522388e-08
+tplh_b=9.584301941e-11 FROM 5.04999999928e-09 TO 5.14584301869e-09
+tphl_b=1.03152188022e-10 FROM 2.51499999987e-08 TO 2.52531521867e-08
+tp_avg: (tPLH_A+tPHL_A+tPLH_B+tPHL_B)/4=9.29804387744e-11
+pavg: AVG((-V(VDD)*I(V2)) )=6.87684796302e-06 FROM 5e-09 TO 8e-08
