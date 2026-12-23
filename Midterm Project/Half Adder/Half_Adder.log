@@ -1,21 +1,21 @@
 LTspice 26.0.1 for Windows
 Circuit: D:\Downloads\VLSI Design (ET4340E)\Midterm Project\Half Adder\Half_Adder.net
-Start Time: Tue Dec 22 18:21:52 2026
+Start Time: Wed Dec 23 08:21:13 2026
 solver = Normal
-Maximum thread count: 12
+Maximum thread count: 8
 tnom = 27
 temp = 27
 method = trap
-WARNING: Node n010 is floating.
-WARNING: Node n018 is floating.
-WARNING: Node n015 is floating.
-WARNING: Node n016 is floating.
 WARNING: Node n011 is floating.
-WARNING: Node n012 is floating.
+WARNING: Node n019 is floating.
+WARNING: Node n016 is floating.
 WARNING: Node n017 is floating.
-WARNING: Node nc_01 is floating.
+WARNING: Node n012 is floating.
+WARNING: Node n013 is floating.
+WARNING: Node n018 is floating.
 WARNING: Node n006 is floating.
 WARNING: Node n007 is floating.
+WARNING: Node n008 is floating.
 WARNING: Node n003 is floating.
 WARNING: Node n004 is floating.
 
@@ -24,7 +24,7 @@ Direct Newton iteration failed to find operating point.
 Starting Gmin stepping
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 1.523 seconds.
+Total elapsed time: 0.231 seconds.
 
 Files loaded:
 D:\Downloads\VLSI Design (ET4340E)\Midterm Project\Half Adder\Half_Adder.net
