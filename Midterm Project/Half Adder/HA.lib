@@ -1,0 +1,32 @@
+* Half Adder - 18 MOS
+* GF180MCU-derived 3.3V model
+* W = 1um, L = 0.28um
+* Pins: A B SUM COUT
+
+.GLOBAL VDD
+
+.SUBCKT HA A B SUM COUT
+
+* AND2: COUT = A AND B
+M1 VDD A N001 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M2 VDD B N001 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M3 N001 A N002 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M4 N002 B 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M5 VDD N001 COUT VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M6 COUT N001 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+
+* XOR2: SUM = A XOR B
+M7 VDD A N008 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M8 N008 A 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M9 VDD B N009 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M10 N009 B 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M11 VDD A N005 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M12 VDD B N005 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M13 N005 N008 SUM VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M14 N005 N009 SUM VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M15 SUM N008 N013 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M16 SUM A N014 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M17 N013 N009 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M18 N014 B 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+
+.ENDS HA

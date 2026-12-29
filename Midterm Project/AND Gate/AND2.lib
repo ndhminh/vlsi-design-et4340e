@@ -1,0 +1,15 @@
+.GLOBAL VDD
+
+.SUBCKT AND2 A B Y
+
+* NAND2
+M1 VDD A N001 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M2 VDD B N001 VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M3 N001 A N002 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+M4 N002 B 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+
+* Inverter
+M5 VDD N001 Y VDD gf180_pmos_3p3 l=0.28u w=1u m=1
+M6 Y N001 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
+
+.ENDS AND2

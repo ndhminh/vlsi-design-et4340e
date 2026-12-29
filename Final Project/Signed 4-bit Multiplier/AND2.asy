@@ -1,0 +1,12 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal 80 64 -48 -32
+PIN -48 0 LEFT 8
+PINATTR PinName A
+PINATTR SpiceOrder 1
+PIN -48 32 LEFT 8
+PINATTR PinName B
+PINATTR SpiceOrder 2
+PIN 80 0 RIGHT 8
+PINATTR PinName y
+PINATTR SpiceOrder 3
