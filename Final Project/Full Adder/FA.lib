@@ -1,24 +1,60 @@
-* Full Adder - 42 MOS
+* Full Adder - 28 CMOS Transistors
 * GF180MCU-derived 3.3V model
-* Hierarchical implementation: 2x HA + 1x OR2
 * Pins: A B CIN SUM COUT
 
 .GLOBAL VDD
 
 .SUBCKT FA A B CIN SUM COUT
 
-* First Half Adder
-* S1 = A XOR B
-* C1 = A AND B
-XHA1 A B S1 C1 HA
+* ==========================================
+* CARRY GENERATION NETWORK
+* ==========================================
 
-* Second Half Adder
-* SUM = S1 XOR CIN
-* C2 = S1 AND CIN
-XHA2 S1 CIN SUM C2 HA
+* PMOS pull-up network
+M1  N002 CIN COUTBAR VDD gf180_pmos_3p3 l=0.28u w=1u
+M2  VDD  A   N002    VDD gf180_pmos_3p3 l=0.28u w=1u
+M3  VDD  B   N002    VDD gf180_pmos_3p3 l=0.28u w=1u
+M4  VDD  A   N004    VDD gf180_pmos_3p3 l=0.28u w=1u
+M5  N004 B   COUTBAR VDD gf180_pmos_3p3 l=0.28u w=1u
 
-* Carry output
-* COUT = C1 OR C2
-XOR1 C1 C2 COUT OR2
+* NMOS pull-down network
+M6  COUTBAR CIN N006 0 gf180_nmos_3p3 l=0.28u w=1u
+M7  N006 A   0     0 gf180_nmos_3p3 l=0.28u w=1u
+M8  N006 B   0     0 gf180_nmos_3p3 l=0.28u w=1u
+M9  COUTBAR B N009 0 gf180_nmos_3p3 l=0.28u w=1u
+M10 N009 A   0     0 gf180_nmos_3p3 l=0.28u w=1u
+
+* COUT output inverter
+M11 VDD COUTBAR COUT VDD gf180_pmos_3p3 l=0.28u w=1u
+M12 COUT COUTBAR 0 0 gf180_nmos_3p3 l=0.28u w=1u
+
+
+* ==========================================
+* SUM GENERATION NETWORK
+* ==========================================
+
+* PMOS pull-up network
+M13 VDD A N003 VDD gf180_pmos_3p3 l=0.28u w=1u
+M14 VDD B N003 VDD gf180_pmos_3p3 l=0.28u w=1u
+M15 VDD CIN N003 VDD gf180_pmos_3p3 l=0.28u w=1u
+M16 N003 COUTBAR SUMBAR VDD gf180_pmos_3p3 l=0.28u w=1u
+
+M17 VDD A N001 VDD gf180_pmos_3p3 l=0.28u w=1u
+M18 N001 B N005 VDD gf180_pmos_3p3 l=0.28u w=1u
+M19 N005 CIN SUMBAR VDD gf180_pmos_3p3 l=0.28u w=1u
+
+* NMOS pull-down network
+M20 SUMBAR COUTBAR N007 0 gf180_nmos_3p3 l=0.28u w=1u
+M21 N007 A 0 0 gf180_nmos_3p3 l=0.28u w=1u
+M22 N007 B 0 0 gf180_nmos_3p3 l=0.28u w=1u
+M23 N007 CIN 0 0 gf180_nmos_3p3 l=0.28u w=1u
+
+M24 SUMBAR CIN N008 0 gf180_nmos_3p3 l=0.28u w=1u
+M25 N008 B N010 0 gf180_nmos_3p3 l=0.28u w=1u
+M26 N010 A 0 0 gf180_nmos_3p3 l=0.28u w=1u
+
+* SUM output inverter
+M27 VDD SUMBAR SUM VDD gf180_pmos_3p3 l=0.28u w=1u
+M28 SUM SUMBAR 0 0 gf180_nmos_3p3 l=0.28u w=1u
 
 .ENDS FA
