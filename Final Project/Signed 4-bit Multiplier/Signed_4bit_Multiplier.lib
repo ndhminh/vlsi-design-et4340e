@@ -7,21 +7,7 @@
 * Outputs: P0 P1 P2 P3 P4 P5 P6 P7
 *
 * Cell count: 10 AND2 + 6 NAND2 + 4 HA + 9 FA
-* Transistor count: 534 MOS
-* ============================================================
-
-.GLOBAL VDD
-
-* NAND2: Y = NOT(A AND B)
-.SUBCKT NAND2 A B Y
-
-M1 Y A VDD VDD gf180_pmos_3p3 l=0.28u w=1u m=1
-M2 Y B VDD VDD gf180_pmos_3p3 l=0.28u w=1u m=1
-
-M3 Y A N001 0 gf180_nmos_3p3 l=0.28u w=1u m=1
-M4 N001 B 0 0 gf180_nmos_3p3 l=0.28u w=1u m=1
-
-.ENDS NAND2
+* Transistor count: 408 MOS
 
 * ============================================================
 * SIGNED MULTIPLIER
