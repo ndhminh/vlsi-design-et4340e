@@ -1,0 +1,26 @@
+
+* ============================================================
+* GF180MCU REFERENCE INVERTERS
+* W = 1um, L = 0.28um
+* ============================================================
+
+.GLOBAL VDD
+
+* 1x Reference Inverter
+.SUBCKT INV1 IN OUT
+
+MP OUT IN VDD VDD gf180_pmos_3p3 W=1u L=0.28u
+MN OUT IN 0 0 gf180_nmos_3p3 W=1u L=0.28u
+
+.ENDS INV1
+
+
+* 4x Reference Inverter
+.SUBCKT INV4 IN OUT
+
+X1 IN OUT INV1
+X2 IN OUT INV1
+X3 IN OUT INV1
+X4 IN OUT INV1
+
+.ENDS INV4

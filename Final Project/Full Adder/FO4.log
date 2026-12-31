@@ -1,0 +1,30 @@
+LTspice 26.0.1 for Windows
+Circuit: D:\Downloads\VLSI Design (ET4340E)\Final Project\Full Adder\FO4.net
+Start Time: Thu Dec 31 05:11:19 2026
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 6.013 seconds.
+
+Files loaded:
+D:\Downloads\VLSI Design (ET4340E)\Final Project\Full Adder\FO4.net
+D:\Downloads\VLSI Design (ET4340E)\Gf180mcu_for_LTspice\gf180_ptm_style.lib
+D:\Downloads\VLSI Design (ET4340E)\Final Project\Full Adder\FA.lib
+D:\Downloads\VLSI Design (ET4340E)\Midterm Project\Reference Inverter\INV.lib
+
+cin_sum_plh=3.75267964185e-10 FROM 1.21763366278e-08 TO 1.2551604592e-08
+cin_sum_phl=3.37970059947e-10 FROM 2.10395025865e-09 TO 2.4419203186e-09
+cin_cout_plh=2.25320951556e-10 FROM 2.10395025865e-09 TO 2.3292712102e-09
+cin_cout_phl=2.43327605284e-10 FROM 1.21763366278e-08 TO 1.24196642331e-08
+s_sum_r=2.44995540504e-10 FROM 1.24509690117e-08 TO 1.26959645522e-08
+s_sum_f=1.67838144225e-10 FROM 2.35731923149e-09 TO 2.52515737571e-09
+s_cout_r=2.40310903648e-10 FROM 2.23253711178e-09 TO 2.47284801542e-09
+s_cout_f=1.85391157782e-10 FROM 1.23270916027e-08 TO 1.25124827604e-08
+pavg: AVG((-V(VDD)*I(VDD)) )=6.16717987302e-05 FROM 2e-09 TO 2.2e-08
+cin_sum_plh_fo4: CIN_SUM_PLH/91.408p=4.10541707712
+cin_sum_phl_fo4: CIN_SUM_PHL/91.408p=3.69737944104
+cin_cout_plh_fo4: CIN_COUT_PLH/91.408p=2.46500253322
+cin_cout_phl_fo4: CIN_COUT_PHL/91.408p=2.66199463159
